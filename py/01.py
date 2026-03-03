@@ -1,24 +1,16 @@
-name = "Edwin"
+name = "Edwin Ambrose"
 age = 39
-weight = 80.2
-is_male = True
 
-print(name)
-print(type(name))
+message_1 = f"My name is {name} and I am {age} years old."
+
+print(message_1)
 
 
-x = 10
-y = 3
 
-print(x + y)
-print(x - y)
-print(x * y)
-print(x / y)
-print(x // y)
-print(x % y)
-print(x ** y)
+text = """Python is a powerful programming language. It's easy to learn
+and versatile!
+You  can  use  Python  for  web  development,  data  science,  and 
+automation. The syntax is clean and readable. This makes Python perfect for beginners and experts alike."""
 
-celcius = 25
-fahrenheit = (celcius * 9/5) + 32
-
-print(fahrenheit)
+character_count = len(text)
+Word_count = len(text.split())                      
